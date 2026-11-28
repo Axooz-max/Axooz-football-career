@@ -56,7 +56,7 @@ Vérifié dans mon navigateur de test, avec Internet entièrement bloqué et un 
 - [ ] **À vérifier toi-même** :
   - test sur un vrai téléphone (Android + iPhone) et sur PC ;
   - fluidité sur un appareil modeste (régler la qualité BASSE par défaut si besoin) ;
-  - textes : le jeu est en français, avec une traduction anglaise partielle (Poki vise un public international) ;
+  - textes : au premier lancement, le joueur choisit Français ou English (bouton 🌍 au garage pour changer). Quelques textes rares peuvent rester en français ;
   - âge du public et contenus (pas de violence réaliste, pas de musique protégée intégrée).
 
 ## 4. Visuels fournis (`poki/assets/`)
