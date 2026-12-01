@@ -65,9 +65,9 @@ Vérifié dans mon navigateur de test, avec Internet entièrement bloqué et un 
 |---|---|
 | `thumbnail_512x512.png`, `thumbnail_1024x1024.png` | vignette carrée du jeu (logo + voiture) |
 | `cover_1280x720.png` | image large 16:9 |
-| `screenshot_*_1280x720.png` (6) | captures : garage, conduite, voiture, crash, concert, vue de la ville |
+| `screenshot_*_1280x720.png` (9) | captures : garage, conduite et crash **en anglais**, plus 07 menu des modes, 08 pluie avec essuie-glaces et 09 menu pause (en anglais). Les 03, 05 et 06 sont encore en français |
 | `trailer_1280x720.mp4` | vidéo de 15 s (montage des captures) |
-| `gameplay_854x480.mp4` | **vraie vidéo de gameplay** de 12 s filmée dans le jeu (nuit, derby, saut et crash au ralenti) |
+| `gameplay_854x480.mp4` | **vraie vidéo de gameplay** de 11 s filmée dans le jeu (carambolage, voitures qui se percutent, saut et crash au ralenti) |
 
 > Les tailles exactes exigées par Poki peuvent différer : redimensionne si leur formulaire demande d'autres dimensions.
 > La vidéo est un montage d'images fixes. Une **vraie capture de jeu** (filmée sur ton PC en qualité HAUTE) sera bien plus convaincante :
