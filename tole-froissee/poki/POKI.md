@@ -67,6 +67,7 @@ Vérifié dans mon navigateur de test, avec Internet entièrement bloqué et un 
 | `cover_1280x720.png` | image large 16:9 |
 | `screenshot_*_1280x720.png` (6) | captures : garage, conduite, voiture, crash, concert, vue de la ville |
 | `trailer_1280x720.mp4` | vidéo de 15 s (montage des captures) |
+| `gameplay_854x480.mp4` | **vraie vidéo de gameplay** de 12 s filmée dans le jeu (nuit, derby, saut et crash au ralenti) |
 
 > Les tailles exactes exigées par Poki peuvent différer : redimensionne si leur formulaire demande d'autres dimensions.
 > La vidéo est un montage d'images fixes. Une **vraie capture de jeu** (filmée sur ton PC en qualité HAUTE) sera bien plus convaincante :
